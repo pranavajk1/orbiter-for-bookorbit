@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.1](https://github.com/pranavajk1/orbiter-for-bookorbit/compare/v0.3.0...v0.3.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** raise Guava past GHSA-xxph-c9ww-hj94, and update AndroidX, Hilt, kotlinx.serialization and the build tools ([0f4a554](https://github.com/pranavajk1/orbiter-for-bookorbit/commit/0f4a554c45962632911af18928b4fae19e405d14))
+
 ## [0.3.0](https://github.com/pranavajk1/orbiter-for-bookorbit/compare/v0.2.1...v0.3.0) (2026-11-20)
 
 
