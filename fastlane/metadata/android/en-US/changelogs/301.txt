@@ -1,0 +1,2 @@
+• Checked against BookOrbit server 3.11: everything keeps working, with nothing that needs the official app
+• Updated libraries, including a fix for a security advisory in a component that audiobook playback uses
