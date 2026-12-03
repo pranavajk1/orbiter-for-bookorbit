@@ -1,14 +1,14 @@
 [versions]
 # Build tooling
-agp = "9.5.0"
+agp = "9.5.3"
 kotlin = "2.4.21"
-ksp = "2.3.13"
-playPublisher = "4.1.1"
+ksp = "2.3.15"
+playPublisher = "4.1.2"
 
 # AndroidX core / lifecycle / activity
 coreKtx = "1.19.1"
 coreSplashscreen = "1.2.0"
-lifecycle = "2.11.0"
+lifecycle = "2.11.1"
 appcompat = "1.8.0"
 activityCompose = "1.13.0"
 
@@ -17,20 +17,22 @@ composeBom = "2026.09.00"
 navigationCompose = "2.10.2"
 
 # DI
-hilt = "2.60.1"
+hilt = "2.61"
 androidxHilt = "1.4.0"
 
 # Networking
 retrofit = "3.0.0"
 okhttp = "5.5.1"
-kotlinxSerialization = "1.12.0"
+kotlinxSerialization = "1.13.0"
 coroutines = "1.11.0"
 
 # Media / images
 media3 = "1.11.1"
+# Media3 1.11 still brings Guava 33.3.1, which has GHSA-xxph-c9ww-hj94; raised by a constraint in app/build.gradle.kts.
+guava = "33.8.0-android"
 coil = "3.6.3"
 playServicesCast = "23.0.0"
-androidxMediarouter = "1.8.1"
+androidxMediarouter = "1.9.0"
 
 # Persistence
 room = "2.8.5"
@@ -51,9 +53,9 @@ junit = "4.13.2"
 androidxJunit = "1.3.0"
 espresso = "3.7.0"
 turbine = "1.2.1"
-mockk = "1.14.11"
-robolectric = "4.17"
-roborazzi = "1.77.0"
+mockk = "1.14.13"
+robolectric = "4.18.1"
+roborazzi = "1.81.0"
 
 [libraries]
 # AndroidX core
@@ -98,6 +100,7 @@ kotlinx-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-
 kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "coroutines" }
 
 # Media + images
+guava = { group = "com.google.guava", name = "guava", version.ref = "guava" }
 androidx-media3-exoplayer = { group = "androidx.media3", name = "media3-exoplayer", version.ref = "media3" }
 androidx-media3-datasource-okhttp = { group = "androidx.media3", name = "media3-datasource-okhttp", version.ref = "media3" }
 androidx-media3-session = { group = "androidx.media3", name = "media3-session", version.ref = "media3" }

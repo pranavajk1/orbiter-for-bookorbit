@@ -4,7 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-SERVER_VERSION=3.6.0
+SERVER_VERSION=3.11.0
 URL=http://localhost:3000/api/v1
 
 if [[ ! -f .env ]]; then

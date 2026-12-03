@@ -168,6 +168,10 @@ roborazzi {
 }
 
 dependencies {
+    constraints {
+        implementation(libs.guava) { because("GHSA-xxph-c9ww-hj94: Media3 brings 33.3.1; fixed in 33.7.2") }
+    }
+
     // Core / lifecycle / activity
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.core.splashscreen)
